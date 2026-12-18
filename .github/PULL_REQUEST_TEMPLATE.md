@@ -1,7 +1,7 @@
 ### Summary
 
 <!-- 
-Summarize the feature.
+Summarize the change.
 -->
 
 ### Linked Issues
@@ -33,7 +33,7 @@ Does this PR introduce any breaking changes? If yes, describe them.
 
 ### Review
 
-**Typical tasks**
+#### Typical tasks
 
 - [ ] Merge request is well described
 - [ ] Added `Obsolete` attributes if necessary
@@ -44,7 +44,7 @@ Does this PR introduce any breaking changes? If yes, describe them.
 - [ ] *Manual* is created / updated
 - [ ] Ports to other maintained versions are created
 
-**Clean code**
+#### Clean code
 
 - [ ] *All* unused references are removed
 - [ ] Clean code rules are respected with passion (naming, ...)
